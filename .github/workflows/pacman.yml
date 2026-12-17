@@ -20,6 +20,7 @@ jobs:
         uses: abozanona/pacman-contribution-graph@v5.0.0
         with:
           github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ secrets.GH_PAT || github.token }}
           games: 'pacman'
           player_style: 'opportunistic'
 

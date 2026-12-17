@@ -75,7 +75,7 @@ I'm going deeper into backend architecture, system design, and AI integrations. 
 <h2 align="center">Activity Graph</h2>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=anmol-devs&bg_color=0D1117&color=E6EDF3&line=3B82F6&point=58A6FF&area=true&hide_border=true&radius=16" alt="Activity Graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=anmol-devs&bg_color=0D1117&color=E6EDF3&line=3B82F6&point=58A6FF&area=true&hide_border=true&radius=16" alt="Activity Graph" />
 </p>
 
 <h2 align="center">Commit Activity</h2>
